@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi 👋, I'm Mohd Zubair Ansari
 
-<!--
-**zubairshafi630/zubairshafi630** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Full Stack Developer (React + Python)**  
+🎓 B.Tech in Computer Science and Engineering  
+🚀 Passionate about building scalable web applications, AI-driven systems, and exploring cutting-edge technologies.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 About Me  
+- 🌍 Based in **Delhi, India**  
+- 🧩 Experienced in **React**, **JavaScript**, and **Python**  
+- 🖥️ Backend experience with **Django**, **FastAPI**, and **Flask**  
+- 🤖 Currently learning and working with new AI tools like **CrewAI**, **LangChain**, and **LangGraph**  
+- 🤝 Open to collaborating on **MERN**, **AI/ML**, and **Python-based** projects  
+
+---
+
+### 🛠️ Tech Stack
+
+**Frontend:**  
+React · JavaScript · HTML5 · CSS3 · TailwindCSS · Bootstrap · Material UI  
+
+**Backend:**  
+Python · Django · FastAPI · Flask · Node.js · Express  
+
+**Database & Tools:**  
+MongoDB · MySQL · Git · GitHub · VS Code  
+
+**AI / ML Tools & Libraries:**  
+CrewAI · LangChain · LangGraph · OpenAI API · TensorFlow · scikit-learn  
+
+---
+
+⭐ *"Code. Learn. Build. Repeat."*
